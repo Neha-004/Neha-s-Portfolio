@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+/* Gradient for Hero left-side line */
+.violet-gradient {
+  background: linear-gradient(180deg, #915eff 0%, #2e0068 100%);
+}
+
+/* Gradient for Navbar dropdown */
+.black-gradient {
+  background: linear-gradient(90deg, #111132 0%, #1a1a3a 100%);
+}
+
+/* Background image for Hero section */
+.bg-hero-pattern {
+  background-image: url("/src/assets/herobg.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+/* Optional: Gradient for text highlight */
+.text-gradient {
+  background: linear-gradient(90deg, #915eff, #4d24b8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
